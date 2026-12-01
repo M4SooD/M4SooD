@@ -1,14 +1,14 @@
 <div align="center">
 
-# Masood Moosavi
+# Masoud Mousavi
 
 ### Senior Front-End Engineer
 
 I build fast, reliable web products for **fintech, SaaS, and real-time data**—with a focus on frontend architecture, performance, and maintainable systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://m4sood-dev.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://m4sood-dev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/masood-moosavi/)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m4sood.m@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Masoud.Mousavi.dev@gmail.com)
 
 </div>
 
@@ -26,9 +26,9 @@ I turn complex product requirements into responsive, accessible, and production-
 | Challenge | Engineering approach | Result |
 | --- | --- | --- |
 | Slow initial application load | Route splitting, lazy loading, tree shaking, and performance budgets | **~30% faster initial load** |
-| Expensive real-time market-data transforms | Optimized order-book and candlestick processing | **~50 ms reduced to <5 ms** |
+| Expensive real-time market-data transforms | Optimized order-book and candlestick widget processing | **~50ms -> <5ms widget render** |
 | Unstable frontend releases | Jest, Testing Library, and Cypress coverage in CI | **~50% fewer emergency rollbacks** |
-| AngularJS/jQuery legacy portal | Phased migration to React with reusable foundations | **~30 screens and 70–80% migrated in five months** |
+| AngularJS/jQuery legacy portal | 5-month zero-downtime Strangler Fig migration to React | **~30 screens (70–80%) migrated with zero downtime** |
 | Repeated UI setup across projects | Reusable Sass component library | **Setup reduced from 4–5 hours to ~1 hour** |
 
 ## Selected work
@@ -36,9 +36,9 @@ I turn complex product requirements into responsive, accessible, and production-
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
 | [**Portfolio v2**](https://github.com/M4SooD/portfolio-v2) | Production-minded portfolio with accessible primitives, server-rendered content, secure contact delivery, SEO, and automated tests | Next.js 16, React 19, TypeScript, Tailwind CSS, Radix UI, Vitest |
-| [**Telemetry Dashboard**](https://github.com/M4SooD/telemetry-dashboard) | A focused telemetry interface with lightweight state management and a modern styling system | React 19, TypeScript, Zustand, Panda CSS, Vite |
+| [**Telemetry Dashboard**](https://github.com/M4SooD/telemetry-dashboard) | Real-time crypto telemetry interface with live Binance WebSocket streaming, atomic Zustand subscriptions, and Panda CSS | React 19, TypeScript, Zustand, Panda CSS, Vite |
+| [**Music Bot**](https://github.com/M4SooD/music-bot) | Telegram-first music platform MVP with Spotify/yt-dlp resolution, URL safety guards, and modular domain tests | TypeScript, Node.js, pnpm |
 | [**Next.js Enterprise Starter**](https://github.com/M4SooD/nextjs-enterprise-starter) | A scalable App Router foundation with modular architecture, strict typing, and centralized API concerns | Next.js 16, React 19, TypeScript, Axios, Tailwind CSS |
-| [**Uniswap Interface**](https://github.com/M4SooD/uniswap-interface) | A Web3 interface exploration connecting a modern frontend to Ethereum tooling | Next.js 16, React 19, TypeScript, ethers v6 |
 
 ## Core toolbox
 
@@ -67,6 +67,6 @@ I care about software that remains understandable after launch: measure before o
 
 ### Let’s build something dependable.
 
-[Portfolio](https://m4sood-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/masood-moosavi/) · [Email](mailto:m4sood.m@gmail.com)
+[Portfolio](https://m4sood-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/masood-moosavi/) · [Email](mailto:Masoud.Mousavi.dev@gmail.com)
 
 </div>
